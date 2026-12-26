@@ -5,7 +5,7 @@ BASE = "https://jsonplaceholder.typicode.com"
 
 def test_get_single_post_returns_200():
     r = requests.get(f"{BASE}/posts/1", timeout=10)
-    assert r.status_code == 500
+    assert r.status_code == 200
     assert r.json()["id"] == 1
 
 
